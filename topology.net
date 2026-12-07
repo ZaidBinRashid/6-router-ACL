@@ -1,0 +1,123 @@
+autostart = False
+version = 0.8.6
+[127.0.0.1:7202]
+    workingdir = C:\Users\zaidb\AppData\Local\Temp
+    udp = 10201
+    [[7200]]
+        image = C:\Users\zaidb\Downloads\GNS3\c7200-a3jk9s-mz.124-25g.image
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R5]]
+        console = 2105
+        aux = 2505
+        cnfg = configs\R5.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R1 f1/0
+        f1/1 = R2 f1/0
+        slot2 = PA-2FE-TX
+        f2/0 = R6 f1/0
+        x = -486.0
+        y = -230.0
+        z = 1.0
+    [[ROUTER R6]]
+        console = 2106
+        aux = 2506
+        cnfg = configs\R6.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R5 f2/0
+        f1/1 = R3 f1/0
+        slot2 = PA-2FE-TX
+        f2/0 = R4 f1/0
+        x = -33.0
+        y = -233.0
+        z = 1.0
+[127.0.0.1:7200]
+    workingdir = C:\Users\zaidb\AppData\Local\Temp
+    udp = 10001
+    [[7200]]
+        image = C:\Users\zaidb\Downloads\GNS3\c7200-a3jk9s-mz.124-25g.image
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R1]]
+        console = 2101
+        aux = 2501
+        cnfg = configs\R1.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R5 f1/0
+        x = -772.0
+        y = -443.0
+        z = 1.0
+    [[ROUTER R2]]
+        console = 2102
+        aux = 2502
+        cnfg = configs\R2.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R5 f1/1
+        x = -787.0
+        y = -18.0
+        z = 1.0
+[127.0.0.1:7201]
+    workingdir = C:\Users\zaidb\AppData\Local\Temp
+    udp = 10101
+    [[7200]]
+        image = C:\Users\zaidb\Downloads\GNS3\c7200-a3jk9s-mz.124-25g.image
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R4]]
+        console = 2104
+        aux = 2504
+        cnfg = configs\R4.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R6 f2/0
+        x = 308.0
+        y = -29.0
+        z = 1.0
+    [[ROUTER R3]]
+        console = 2103
+        aux = 2503
+        cnfg = configs\R3.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R6 f1/1
+        x = 298.0
+        y = -447.0
+        z = 1.0
+[GNS3-DATA]
+    configs = configs
+    m11 = 1.0
+    m22 = 1.0
+    [[NOTE 1]]
+        text = "Block R1 and R2"
+        x = 387.0
+        y = -20.5
+    [[NOTE 2]]
+        text = "Block R1 and R2"
+        x = 375.0
+        y = -440.5
+    [[NOTE 3]]
+        text = "Block R3 and R4"
+        x = -940.0
+        y = -8.5
+    [[NOTE 4]]
+        text = "Block R3 and R4"
+        x = -930.0
+        y = -433.5
+    [[NOTE 5]]
+        text = "10.0.0.0/8"
+        x = -607.0
+        y = -360.5
+    [[NOTE 6]]
+        text = "11.0.0.0/8"
+        x = -594.0
+        y = -106.5
+    [[NOTE 7]]
+        text = "191.6.0.0/16"
+        x = -305.0
+        y = -244.5
+    [[NOTE 8]]
+        text = "201.1.1.0/24"
+        x = 45.0
+        y = -364.5
+    [[NOTE 9]]
+        text = "202.2.2.0/24"
+        x = 13.0
+        y = -104.5
